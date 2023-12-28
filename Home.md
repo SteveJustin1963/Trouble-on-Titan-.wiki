@@ -2,7 +2,7 @@
 
 Certainly! Let's continue the text-based game inspired by the sci-fi book "Trouble on Titan." You find yourself on the surface of Titan, ready to face the challenges that lie ahead.
 
-**You are standing outside the research base on Titan. The icy winds whip around you, and the thick, orange atmosphere looms overhead. What would you like to do?**
+** You are standing outside the research base on Titan. The icy winds whip around you, and the thick, orange atmosphere looms overhead. What would you like to do?**
 
 Options:
 1. Enter the research base.
